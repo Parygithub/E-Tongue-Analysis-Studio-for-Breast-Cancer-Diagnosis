@@ -1,0 +1,8 @@
+shiny
+numpy 
+pandas
+Jinja2
+openpyxl
+matplotlib
+scikit-learn 
+scipy
